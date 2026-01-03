@@ -16,7 +16,7 @@ else
 
   if [[ -z $ELEMENT_DATA ]]
   then
-    
+    echo "I could not find that element in the database."
   else
     echo "$ELEMENT_DATA" | while IFS="|" read ATOMIC_ID NAME SYMBOL TYPE MASS MELT BOIL
     do
